@@ -1,0 +1,18 @@
+{
+    "name": "ChocoNegi.UnityTerminal.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:38d8e14cabff564458c92dfb472384b9"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

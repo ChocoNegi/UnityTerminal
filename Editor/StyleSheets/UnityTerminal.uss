@@ -1,0 +1,152 @@
+/* TOOLBAR STYLING */
+.toolbar {
+    border-bottom-width: 1px;
+    border-bottom-color: #111;
+    padding: 2px;
+    min-height: 32px;
+}
+
+.toolbar-search {
+    width: 200px;
+    flex-shrink: 1;
+    transition-duration: 0.05s;
+}
+
+/* LOG VIEW AREA */
+.log-container {
+    flex-grow: 1; /* Takes up all available space between toolbar and input */
+    flex-shrink: 1;
+    flex-basis: 0;
+    border-width: 1px;
+    background-color: #0c0c0c;
+    margin: 2px;
+    padding: 5px;
+    overflow: hidden;
+}
+
+.log-view #unity-content-container {
+    justify-content: flex-start;
+}
+
+.log-text {
+    color: #cccccc;
+    font-size: 14px;
+    padding: 8px;
+    white-space: pre-wrap; /* This preserves all spaces and newlines exactly as they are */
+    -unity-text-align: upper-left;
+}
+
+.unity-list-view {
+    background-color: rgba(0,0,0,0);
+    border-width: 0;
+}
+
+/* Ensure the scrollview inside grows to fill the space */
+.unity-list-view__scroll-view {
+    flex-grow: 1;
+}
+
+.unity-list-view__empty-label {
+    display: none;
+}
+
+.unity-scroller {
+    padding-left: 2px;
+}
+
+#copy-button {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 36px;
+    height: 36px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(45, 45, 45, 0.8);
+    border-radius: 4px;
+    padding: 0;
+}
+
+.button-icon {
+    width: 16px;
+    height: 16px;
+}
+
+/* INPUT SECTION */
+.input-container {
+    height: 32px;
+    flex-shrink: 0;
+    flex-direction: row;
+    align-items: center;
+    background-color: #2b2b2b;
+    border-top-width: 1px;
+    border-top-color: #3f3f3f;
+    padding-left: 4px;
+    position: relative;
+}
+
+/* LABEL COMMAND CATEGORY */
+.category-label {
+    position: absolute;
+    left: 27px; 
+    top: 7px;
+    color: rgba(0, 255, 0, 0.2);
+    font-size: 12px;
+    -unity-font-style: bold;
+}
+
+.input-field {
+    flex-grow: 1;
+    margin-right: 8px;
+    padding: 0;
+    color: #00ff00;
+    font-size: 12px;
+}
+
+.input-field .unity-text-field__label {
+    color: #00ff00;
+    -unity-font-style: bold;
+}
+
+/* Internal Unity TextField styling to remove default borders/backgrounds */
+.input-field #unity-text-input {
+    background-color: #0f0f0f;
+    color: #00ff00;
+    border-width: 1px;
+    padding: 3px 5px;
+}
+
+.input-field #unity-text-input:focus {
+    border-color: #00ff00;
+}
+
+.input-field:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* HELPER CLASSES */
+.hidden {
+    display: none;
+}
+
+.input-at-top {
+    border-top-width: 0;
+    border-bottom-width: 1px;
+    border-bottom-color: #3f3f3f;
+}
+
+.input-at-bottom {
+    border-top-width: 0;
+}
+
+/* ICON PROCESS RUNNING */
+.icon-process {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    left: 108px; 
+    background-image: url("../StyleSheets/Icons/loading.png");
+    -unity-background-scale-mode: scale-to-fit;
+    -unity-background-image-tint-color: white;
+}

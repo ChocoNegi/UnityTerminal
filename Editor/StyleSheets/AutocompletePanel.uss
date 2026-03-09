@@ -1,0 +1,109 @@
+/* The Main Container (AVE) */
+.ave-container {
+    position: absolute;
+    background-color: rgb(38, 38, 38);
+    visibility: hidden;
+    overflow: visible;
+
+    /* Bevel Borders */
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    
+    border-top-color: rgb(115, 115, 115);
+    border-left-color: rgb(89, 89, 89);
+    border-right-color: rgb(89, 89, 89);
+    border-bottom-color: rgb(115, 115, 115);
+
+    /* Corners */
+    border-radius: 4px;
+}
+
+/* The Autocomplete Visual Element class */
+.ave-container .unity-list-view {
+    flex-shrink: 0; /* Don't let the list get squished */
+    overflow: hidden;
+    width: 300px;
+}
+
+.ave-container .unity-scroller {
+    padding-left: 0px;
+}
+
+.ave-row {
+    flex-direction: row;
+    align-items: center;
+    padding-left: 4px;
+    padding-right: 8px; /* Extra space for the right-aligned text */
+    height: 100%;
+}
+
+.ave-row--selected {
+    background-color: rgb(64, 89, 128);
+}
+
+/* Specific styling for the columns */
+.ave-col-category {
+    width: 16px;
+    height: 16px;
+    margin-right: 6px;
+    flex-shrink: 0;
+    -unity-background-scale-mode: scale-to-fit;
+    position: relative; /* Child absolute elements will stay inside this */
+}
+
+.ave-col-category__badge {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    bottom: -2px;
+    right: -2px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ave-col-primary {
+    color: #DCDCDC;
+    -unity-text-align: middle-left;
+    -unity-font-style: bold;
+    flex-grow: 1;
+}
+
+.ave-col-expansion {
+    width: 150px;
+    color: #aaa;
+    font-size: 11px;
+    -unity-text-align: middle-right;
+    margin-left: 10px; /* Gap between command and expansion */
+}
+
+
+/* The Description Panel class */
+.ave-description-panel {
+    position: absolute;
+    left: 100%;
+    top: 0;
+    width: 250px;
+    max-height: 400px;
+    margin-left: 1px;
+    padding: 12px;
+    background-color: rgb(42, 42, 42);
+    border-left-width: 1px;
+    border-left-color: rgb(55, 55, 55);
+}
+
+.ave-description-title {
+    -unity-font-style: bold;
+    color: #FFA500;
+    margin-bottom: 6px;
+    font-size: 12px;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(255, 165, 0, 0.2);
+    padding-bottom: 4px;
+}
+
+.ave-description-body {
+    color: #B0B0B0;
+    font-size: 11px;
+    min-height: 14px;
+}

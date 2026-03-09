@@ -1,0 +1,17 @@
+{
+    "name": "ChocoNegi.UnityTerminal.Demo",
+    "rootNamespace": "",
+    "references": [
+        "GUID:38d8e14cabff564458c92dfb472384b9",
+        "GUID:dc479969a79ec974fb3930a17f0aab10"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

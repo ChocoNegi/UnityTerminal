@@ -1,0 +1,19 @@
+/* Base style for the toggle */
+.unity-toolbar-toggle {
+    padding-left: 4px;
+    padding-right: 4px;
+    margin-left: 2px;
+    background-color: transparent;
+    border-radius: 2px;
+}
+
+/* Change color when active/toggled on */
+.unity-toolbar-toggle:checked {
+    background-color: rgb(64, 89, 128); /* Match your selection color */
+    color: white;
+}
+
+/* Hover effect */
+.unity-toolbar-toggle:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
