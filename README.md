@@ -1,5 +1,5 @@
 # Unity Terminal
-![UT_Sample](https://github.com/user-attachments/assets/099e5073-4e9c-4afa-ba26-ec62be82c332)
+![UT_Sample](https://github.com/ChocoNegi/UnityTerminal/blob/media-assets/readme-assets/UT_Sample.gif)
 
 A modular, interactive terminal integrated directly into the Unity Editor. Designed for speed, it replaces external shell windows with a unified interface powered by a high-performance autocomplete engine.
 
